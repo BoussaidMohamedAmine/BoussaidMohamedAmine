@@ -15,12 +15,6 @@
 
 ### 🧩 About me
 
-- 🎓 Computer engineering student at **YOUR SCHOOL** — software engineering & distributed systems
-- ⚙️ I build **microservice architectures with Spring Boot**: service decomposition, REST/OpenFeign communication, Eureka discovery, API Gateway, and Spring Security + JWT/OAuth2
-- 🤖 I also work on **deep learning in Python** (transfer learning, language models for predictive typing) — and like wiring models into usable APIs
-- 🔭 Currently looking for a **final-year internship (PFE) / junior backend role**
-- 📫 Reach me at **YOUR.EMAIL@example.com**
-
 ---
 
 ### 🛠️ Tech stack
